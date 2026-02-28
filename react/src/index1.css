@@ -1,0 +1,12 @@
+.app{
+    border:1px solid;
+    background-color: aqua;
+}
+.childA{
+    border: 1px solid;
+    background-color: red;
+}
+.childB{
+    border: 1px solid;
+    background-color: green;
+}
